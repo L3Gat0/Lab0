@@ -1,5 +1,5 @@
 # Lab0
-MIS 547 Lab 0
+MIS 547 Lab 0 : David Garcia Hermosillo (dgarcia592)
 
 
   1. Installed a system package manager (homebrew for MacOS or choclatey for Windows) [X]
